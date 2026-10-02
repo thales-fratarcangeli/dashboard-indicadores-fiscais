@@ -1,5 +1,7 @@
 # Dashboard de Indicadores Fiscais e Financeiros
 
+[![Testes](https://github.com/thales-fratarcangeli/dashboard-indicadores-fiscais/actions/workflows/testes.yml/badge.svg)](https://github.com/thales-fratarcangeli/dashboard-indicadores-fiscais/actions/workflows/testes.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+
 Ferramenta em Python que lê uma série mensal de faturamento, despesas e
 impostos (CSV) e gera um **dashboard de indicadores** — tanto em formato
 texto/ASCII no terminal quanto em um relatório **HTML autocontido** (com
